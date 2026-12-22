@@ -46367,23 +46367,3 @@ frontend/.vite/
 # =========================
 # IDE / Editor
 # =========================
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-.DS_Store
-Thumbs.db
-
-# =========================
-# Logs
-# =========================
-*.log
-logs/
-backend/logs/
-
-# =========================
-# Testing / Cache
-# =========================
-.pytest_cache/
-.coverage
